@@ -21,13 +21,13 @@ export const clinic = {
   state: "Telangana",
   pinCode: "[ADD PIN CODE]",
   /** Shown as written. The call link is made from its digits. */
-  phone: "[PHONE]",
+  phone: "+91 99636 31132",
   /** With country code, for example +91 00000 00000. */
-  whatsapp: "[WHATSAPP NUMBER WITH COUNTRY CODE]",
+  whatsapp: "+91 93988 93028",
   whatsappMessage: "Hello, I would like to book an appointment",
-  hours: "[DAYS AND HOURS]",
+  hours: "Monday to Saturday, 5 PM to 8 PM",
   /** The same hours for search engines, for example ["Mo-Sa 09:00-17:00"]. */
-  hoursSchema: [] as string[],
+  hoursSchema: ["Mo-Sa 17:00-20:00"] as string[],
   reviewsUrl: "[GOOGLE REVIEWS URL]",
   emergencyNumber: "[EMERGENCY NUMBER]",
   latitude: "[ADD LAT]",
