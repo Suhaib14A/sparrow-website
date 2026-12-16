@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-lato), "Segoe UI", Arial, sans-serif;
+  --color-ink: #0f3436;
+  --color-body: #2c4342;
+  --color-muted: #47605f;
+  --color-teal: #1b696d;
+  --color-teal-dark: #124a4d;
+  --color-mint: #7fd0cf;
+  --color-foam: #d3e8e8;
+  --color-mist: #e6f2f2;
+  --color-mist-deep: #d6ebeb;
+  --color-line: #cde2e2;
+  --color-line-deep: #b5d4d4;
+  --color-paper: #fbfdfc;
+  --color-night: #0b2829;
+  --color-ember: #b04a12;
+  --color-ember-ink: #5e2708;
+  --color-ember-bg: #fdf3ec;
+  --color-ember-line: #f1d5c2;
+  --shadow-card: 0 16px 40px rgb(15 52 54 / 0.1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 1.5rem;
+  }
+  body {
+    @apply bg-paper text-body font-sans text-lg leading-relaxed antialiased;
+  }
+  h1, h2, h3 {
+    @apply text-ink font-black text-balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ember);
+    outline-offset: 3px;
+  }
+  summary {
+    @apply cursor-pointer list-none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1240px] px-5 sm:px-7;
+  }
+  .btn {
+    @apply inline-flex min-h-14 items-center justify-center gap-2.5 rounded-full px-6 font-bold no-underline transition-transform hover:-translate-y-px;
+  }
+  .btn-main {
+    @apply bg-teal text-white hover:bg-teal-dark;
+  }
+  .btn-dark {
+    @apply bg-ink text-white;
+  }
+  .btn-light {
+    @apply border-line-deep text-ink border bg-white;
+  }
+  .link {
+    @apply text-teal hover:text-teal-dark font-bold underline underline-offset-4;
+  }
+  .eyebrow {
+    @apply text-teal text-[15px] font-bold tracking-[0.12em] uppercase;
+  }
+  .h-section {
+    @apply text-[32px] leading-tight tracking-tight sm:text-[44px];
+  }
+  .card {
+    @apply border-line rounded-3xl border bg-white;
+  }
+  .lift {
+    @apply transition hover:-translate-y-0.5 hover:shadow-card;
+  }
+  .photo-slot {
+    @apply flex items-center justify-center border-2 border-dashed border-[#7fb3b5] bg-[#c9e2e2] p-6 text-center text-base font-bold text-[#1c5256];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
