@@ -7,14 +7,15 @@ import { CalLoading } from "./CalLoading";
 
 /** One Cal.com inline calendar. Each one on a page needs its own namespace. */
 export default function CalEmbed({ namespace, calLink }: { namespace: string; calLink: string }) {
-  const [ready, setReady] = useState(false);
+  const [status, setStatus] = useState<"loading" | "ready" | "failed">("loading");
 
   useEffect(() => {
     let active = true;
     (async function () {
       const cal = await getCalApi({ namespace });
       if (!active) return;
-      cal("on", { action: "linkReady", callback: () => setReady(true) });
+      cal("on", { action: "linkReady", callback: () => setStatus("ready") });
+      cal("on", { action: "linkFailed", callback: () => setStatus("failed") });
       cal("ui", {
         hideEventTypeDetails: false,
         layout: "month_view",
@@ -31,7 +32,7 @@ export default function CalEmbed({ namespace, calLink }: { namespace: string; ca
 
   return (
     <div className="relative min-h-[700px]">
-      {!ready && <CalLoading />}
+      {status !== "ready" && <CalLoading failed={status === "failed"} />}
       <Cal
         namespace={namespace}
         calLink={calLink}

@@ -33,14 +33,14 @@ export default function Contact() {
           <div className="flex flex-col gap-7">
             <dl className="card divide-line divide-y px-6">
               {details.map((item) => (
-                <div key={item.label} className="flex gap-4 py-5">
-                  <span className="bg-mist text-teal flex size-12 shrink-0 items-center justify-center rounded-2xl">
-                    <Icon name={item.icon} />
-                  </span>
-                  <div className="min-w-0">
-                    <dt className="text-muted text-base font-bold">{item.label}</dt>
-                    <dd className="text-ink font-bold break-words">{item.value}</dd>
-                  </div>
+                <div key={item.label} className="relative py-5 pl-16">
+                  <dt className="text-muted text-base font-bold">
+                    <span className="bg-mist text-teal absolute top-5 left-0 flex size-12 items-center justify-center rounded-2xl">
+                      <Icon name={item.icon} />
+                    </span>
+                    {item.label}
+                  </dt>
+                  <dd className="text-ink font-bold break-words">{item.value}</dd>
                 </div>
               ))}
             </dl>

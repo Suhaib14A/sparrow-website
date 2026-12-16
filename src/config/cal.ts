@@ -2,7 +2,7 @@
 export const cal = {
   clinic: {
     namespace: "clinic",
-    calLink: "sparrow-clinic/[CLINIC VISIT EVENT SLUG]",
+    calLink: "sparrow-clinic/visit",
   },
   online: {
     namespace: "online",

@@ -39,7 +39,7 @@ export default function Home() {
       <section className="bg-mist relative overflow-hidden">
         <div aria-hidden="true" className="border-line-deep absolute -top-52 -right-36 size-[620px] rounded-full border" />
         <div aria-hidden="true" className="bg-mist-deep absolute right-32 -bottom-44 hidden size-[420px] rounded-full lg:block" />
-        <div className="wrap relative grid items-center gap-12 pt-8 pb-28 lg:grid-cols-[1.25fr_1fr] lg:gap-16 lg:pt-12 lg:pb-32">
+        <div className="wrap relative grid items-center gap-12 pt-8 pb-28 lg:gap-12 xl:grid-cols-[1.4fr_1fr] lg:grid-cols-[1.2fr_1fr] lg:pt-12 lg:pb-32">
           <div className="flex flex-col items-start gap-6">
             <p className="border-line text-teal flex items-center gap-2.5 rounded-full border bg-white px-4 py-1.5 text-[15px] font-bold">
               <span aria-hidden="true" className="bg-teal size-2 rounded-full" />
@@ -70,14 +70,14 @@ export default function Home() {
       <div className="wrap relative -mt-16">
         <dl className="shadow-card grid rounded-3xl bg-white md:grid-cols-3">
           {facts.map((fact) => (
-            <div key={fact.label} className="border-mist flex gap-4 border-b p-6 last:border-0 md:border-r md:border-b-0 lg:p-8">
-              <span className="bg-mist text-teal flex size-12 shrink-0 items-center justify-center rounded-2xl">
-                <Icon name={fact.icon} />
-              </span>
-              <div>
-                <dt className="text-muted text-[15px] font-bold tracking-wider uppercase">{fact.label}</dt>
-                <dd className="text-ink font-bold">{fact.value}</dd>
-              </div>
+            <div key={fact.label} className="border-mist relative border-b p-6 pl-[88px] last:border-0 md:border-r md:border-b-0 lg:p-8 lg:pl-24">
+              <dt className="text-muted text-[15px] font-bold tracking-wider uppercase">
+                <span className="bg-mist text-teal absolute top-6 left-6 flex size-12 items-center justify-center rounded-2xl lg:top-8 lg:left-8">
+                  <Icon name={fact.icon} />
+                </span>
+                {fact.label}
+              </dt>
+              <dd className="text-ink font-bold">{fact.value}</dd>
             </div>
           ))}
         </dl>
