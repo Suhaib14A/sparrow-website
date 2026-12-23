@@ -39,16 +39,17 @@ First put this folder in a GitHub repository.
 2. Pick the repository. `netlify.toml` already sets the build command (`npm run build`) and folder (`out`).
 3. Deploy. Every later push to `main` publishes again.
 
-### Cloudflare Pages
+### Cloudflare
 
-1. In the Cloudflare dashboard, create a Pages project and connect the GitHub repository.
-2. Set the build command to `npm run build` and the output directory to `out`.
-3. Deploy.
+1. In the Cloudflare dashboard, open Workers & Pages, create an application and import the GitHub repository.
+2. Keep the project name `sparrow-website`, so it matches `wrangler.jsonc`.
+3. Set the build command to `npm run build` and the deploy command to `npx wrangler deploy`. `wrangler.jsonc` already points at the `out` folder.
+4. Deploy.
 
 ### Connect a domain
 
 1. Buy a domain from any registrar.
-2. Add it in the domain settings of your Vercel, Netlify or Cloudflare Pages project.
+2. Add it in the domain settings of your Vercel, Netlify or Cloudflare project.
 3. Add the DNS records it shows you at your registrar, or move the domain's nameservers as it suggests. HTTPS is set up for you.
 4. On Vercel, deploy again and the site picks up the new address. On other hosts, put it in `siteUrl` in `src/config/clinic.ts`, then push.
 5. Add the site in Google Search Console and submit `https://your-domain/sitemap.xml`.

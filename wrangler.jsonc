@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers: serve the finished static site from out/, with no server code.
+  "name": "sparrow-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
