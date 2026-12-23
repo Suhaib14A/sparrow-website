@@ -9,7 +9,7 @@ const vercelAddress = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const clinic = {
   /** Live address of the site, with no slash at the end. */
-  siteUrl: vercelAddress ? `https://${vercelAddress}` : "https://sparrow-clinic.example",
+  siteUrl: vercelAddress ? `https://${vercelAddress}` : "https://sparrow-clinic.suhaib123.workers.dev",
   name: "Sparrow Clinic",
   doctor: "Dr. Zaid Mazhar Syed",
   title: "Robotic HPB (Gastro) and Laparoscopic Surgeon",
