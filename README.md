@@ -42,7 +42,7 @@ First put this folder in a GitHub repository.
 ### Cloudflare
 
 1. In the Cloudflare dashboard, open Workers & Pages, create an application and import the GitHub repository.
-2. Keep the project name `sparrow-website`, so it matches `wrangler.jsonc`.
+2. Name the project `sparrow-clinic`, so it matches `wrangler.jsonc`.
 3. Set the build command to `npm run build` and the deploy command to `npx wrangler deploy`. `wrangler.jsonc` already points at the `out` folder.
 4. Deploy.
 
