@@ -1,7 +1,12 @@
 import Link from "next/link";
 import { BookButton } from "@/components/Actions";
 
-export const metadata = { title: "Page not found | Sparrow Clinic" };
+export const metadata = {
+  title: "Page not found | Sparrow Clinic",
+  description: "This page does not exist or has moved.",
+  // Replaces the site-wide setting, which would ask search engines to list this page.
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (

@@ -43,6 +43,9 @@ export const clinic = {
   dataContact: "Phone: +91 99636 31132",
   /** Official profile addresses, for search engines. The clinic's and the doctor's are kept apart. */
   sameAs: ["https://www.instagram.com/sparrowclinichyd/"] as string[],
+  /** Codes from Google Search Console and Bing Webmaster Tools ("HTML tag" method). Leave empty if unused. */
+  googleVerification: "",
+  bingVerification: "",
   doctorSameAs: ["https://www.instagram.com/drzaidsurgeon/"] as string[],
 };
 

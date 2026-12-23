@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 const path = "/about-dr-zaid-mazhar-syed/";
 
 export const metadata = pageMeta({
-  title: `About ${clinic.doctor}, Surgeon in Lakdikapul, Hyderabad | ${clinic.name}`,
+  title: `${clinic.doctor}, Surgeon in Hyderabad | ${clinic.name}`,
   description: `Qualifications, robotic fellowship and focus areas of ${clinic.doctor}, robotic HPB (Gastro) and laparoscopic surgeon at ${clinic.name}, Hyderabad.`,
   path,
 });

@@ -16,7 +16,7 @@ export const generateStaticParams = () => services.map(({ slug }) => ({ slug }))
 export async function generateMetadata({ params }: Props) {
   const service = getService((await params).slug);
   return pageMeta({
-    title: `${service.name} in Lakdikapul, Hyderabad | ${clinic.name}`,
+    title: `${service.titleName ?? service.name} in Lakdikapul, Hyderabad | ${clinic.name}`,
     description: service.meta,
     path: `/services/${service.slug}/`,
   });

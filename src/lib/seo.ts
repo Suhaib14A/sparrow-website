@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { address, clinic, isFilled } from "@/config/clinic";
+import { address, clinic, isFilled, links } from "@/config/clinic";
 
 export const absolute = (path: string) => `${clinic.siteUrl}${path}`;
 
@@ -25,13 +25,15 @@ export function pageMeta(input: { title: string; description: string; path: stri
 // Unfilled facts are left out, so search engines never read a [PLACEHOLDER].
 const when = <T extends object>(ok: boolean, value: T) => (ok ? value : {});
 
-function practice(type: "Physician" | "MedicalClinic", name: string, id: string, sameAs: string[]) {
+function practice(type: "Physician" | "MedicalClinic", name: string, id: string, sameAs: string[], path: string, picture: string) {
   return {
     "@type": type,
     "@id": absolute(`/#${id}`),
     name,
-    url: absolute("/"),
-    image: absolute("/og.png"),
+    url: absolute(path),
+    image: absolute(picture),
+    medicalSpecialty: "https://schema.org/Surgical",
+    hasMap: links.directions,
     address: {
       "@type": "PostalAddress",
       streetAddress: clinic.street,
@@ -56,8 +58,9 @@ function practice(type: "Physician" | "MedicalClinic", name: string, id: string,
 export const clinicSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    { ...practice("MedicalClinic", clinic.name, "clinic", clinic.sameAs), description: `${address}. ${clinic.title}.` .replace(/ \[[^\]]*\]/g, "") },
-    { ...practice("Physician", clinic.doctor, "doctor", clinic.doctorSameAs), description: clinic.title, parentOrganization: { "@id": absolute("/#clinic") } },
+    { "@type": "WebSite", "@id": absolute("/#website"), name: clinic.name, url: absolute("/"), inLanguage: "en-IN", publisher: { "@id": absolute("/#clinic") } },
+    { ...practice("MedicalClinic", clinic.name, "clinic", clinic.sameAs, "/", "/og.png"), description: `${address}. ${clinic.title}.` .replace(/ \[[^\]]*\]/g, "") },
+    { ...practice("Physician", clinic.doctor, "doctor", clinic.doctorSameAs, "/about-dr-zaid-mazhar-syed/", "/drzaid.webp"), description: clinic.title, parentOrganization: { "@id": absolute("/#clinic") } },
   ],
 };
 

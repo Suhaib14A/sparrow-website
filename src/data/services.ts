@@ -1,7 +1,9 @@
 export type Service = {
   slug: string;
-  /** Page heading, and the [Service] part of the page title. */
+  /** Page heading. */
   name: string;
+  /** Shorter name for the page title, where search engines cut off long ones. */
+  titleName?: string;
   /** One line for cards and under the heading. */
   short: string;
   /** Meta description, under 160 characters. */
@@ -46,6 +48,7 @@ export const services: Service[] = [
   {
     slug: "gallbladder-surgery",
     name: "Gallbladder Stones and Gallbladder Surgery",
+    titleName: "Gallbladder Surgery",
     short: "Stones that can cause pain after meals, and keyhole surgery to remove the gallbladder when it is needed.",
     meta: "What gallbladder stones are, the signs to watch for, and how keyhole gallbladder surgery works. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -69,6 +72,7 @@ export const services: Service[] = [
   {
     slug: "appendix-surgery",
     name: "Appendicitis and Appendix Surgery",
+    titleName: "Appendix Surgery",
     short: "Tummy pain that often moves to the lower right side, and surgery to remove an infected appendix.",
     meta: "Signs of appendicitis, when to get urgent help, and how open and keyhole appendix surgery work. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -92,6 +96,7 @@ export const services: Service[] = [
   {
     slug: "piles-fissure-fistula",
     name: "Piles, Fissure and Fistula Treatment",
+    titleName: "Piles and Fistula Treatment",
     short: "Pain, bleeding or lumps around the back passage, treated with medicine, laser or surgery.",
     meta: "How piles (haemorrhoids), fissure and fistula differ, when to see a surgeon, and where laser treatment fits. Sparrow Clinic, Hyderabad.",
     what: {
@@ -115,6 +120,7 @@ export const services: Service[] = [
   {
     slug: "varicose-veins-laser-treatment",
     name: "Varicose Veins Laser Treatment",
+    titleName: "Varicose Veins Treatment",
     short: "Swollen, twisted leg veins that can ache or feel heavy, and laser treatment to close the faulty vein.",
     meta: "What varicose veins are, when to see a surgeon, and how laser treatment closes a faulty vein. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -138,6 +144,7 @@ export const services: Service[] = [
   {
     slug: "circumcision",
     name: "Circumcision, Including Laser",
+    titleName: "Circumcision",
     short: "Removal of the foreskin for medical, religious or personal reasons, using laser or standard methods.",
     meta: "Why circumcision is done, what the consultation covers, and how laser and standard methods compare. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -161,6 +168,7 @@ export const services: Service[] = [
   {
     slug: "liver-pancreas-bile-duct",
     name: "Liver, Pancreas and Bile Duct (HPB) Surgery",
+    titleName: "Liver and Pancreas Surgery",
     short: "Care for stones, growths and blockages in the liver, pancreas and bile ducts, which can cause jaundice.",
     meta: "What HPB conditions are, warning signs such as jaundice, and how liver, pancreas and bile duct surgery is planned. Sparrow Clinic, Hyderabad.",
     what: {
@@ -184,6 +192,7 @@ export const services: Service[] = [
   {
     slug: "gastrointestinal-surgery",
     name: "Gastro and Gastrointestinal Surgery",
+    titleName: "Gastro Surgery",
     short: "Surgery for problems of the food pipe, stomach and bowel, such as blockages, ulcers and growths.",
     meta: "Which stomach and bowel problems may need surgery, the tests involved, and how keyhole methods work. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -322,6 +331,7 @@ export const services: Service[] = [
   {
     slug: "surgery-with-diabetes-high-blood-pressure-or-pregnancy",
     name: "Surgery with Diabetes, High Blood Pressure or Pregnancy",
+    titleName: "Surgery with Diabetes",
     short: "Extra checks and planning before surgery if you have diabetes, high blood pressure or are pregnant.",
     meta: "How surgery is planned for people with diabetes, high blood pressure or a pregnancy, and what to tell the doctor. Sparrow Clinic, Hyderabad.",
     what: {

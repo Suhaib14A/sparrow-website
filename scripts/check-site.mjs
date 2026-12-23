@@ -21,9 +21,11 @@ for (const file of pages) {
     else if (seen[key].has(value)) fail(`same ${key} as ${seen[key].get(value)}`);
     seen[key].set(value, file);
   }
+  if ((found.title ?? "").replace(/&\w+;/g, "&").length > 70 && file !== "index.html") fail("title too long, search engines will cut it off");
   if ((found.description ?? "").length >= 160) fail("description too long");
   if ((html.match(/<h1[\s>]/g) ?? []).length !== 1) fail("needs exactly one H1");
   if (!html.includes('property="og:title"') || !html.includes('property="og:image"')) fail("Open Graph tags missing");
+  if (/<meta name="robots" content="[^"]*noindex/.test(html)) fail("hidden from search engines");
   if (!html.includes("For a medical emergency, call")) fail("emergency line missing");
   if (/<img(?![^>]*\balt=)/.test(html)) fail("image without alt");
   if (/cal\.com\/embed|app\.cal\.com/.test(html)) fail("Cal.com script in the page");

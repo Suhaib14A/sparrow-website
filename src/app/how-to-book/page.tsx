@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 const path = "/how-to-book/";
 
 export const metadata = pageMeta({
-  title: `How to Book an Appointment in Lakdikapul, Hyderabad | ${clinic.name}`,
+  title: `How to Book by WhatsApp or Phone | ${clinic.name}, Hyderabad`,
   description: `Simple numbered steps to book a visit with ${clinic.doctor} by WhatsApp or by phone. A family member can help you book.`,
   path,
 });

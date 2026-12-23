@@ -15,6 +15,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(clinic.siteUrl),
   // Phone numbers are linked by hand, so browsers need not guess at them.
   formatDetection: { telephone: false },
+  applicationName: clinic.name,
+  category: "health",
+  // Lets Google show full-size images and longer text previews.
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  verification: {
+    ...(clinic.googleVerification && { google: clinic.googleVerification }),
+    ...(clinic.bingVerification && { other: { "msvalidate.01": clinic.bingVerification } }),
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#e6f2f2", viewportFit: "cover" };
