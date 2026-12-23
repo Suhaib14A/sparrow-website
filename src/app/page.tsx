@@ -85,7 +85,7 @@ export default function Home() {
               </dt>
               <dd className="text-ink font-bold whitespace-pre-line">
                 {fact.href ? (
-                  <a href={fact.href} className="hover:text-teal underline underline-offset-4">
+                  <a href={fact.href} className="hover:text-teal">
                     {fact.value}
                   </a>
                 ) : (

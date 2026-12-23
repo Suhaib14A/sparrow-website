@@ -28,10 +28,12 @@ export const clinic = {
   hours: "Monday to Saturday, 5 PM to 8 PM",
   /** The same hours for search engines, for example ["Mo-Sa 09:00-17:00"]. */
   hoursSchema: ["Mo-Sa 17:00-20:00"] as string[],
-  reviewsUrl: "[GOOGLE REVIEWS URL]",
-  emergencyNumber: "[EMERGENCY NUMBER]",
-  latitude: "[ADD LAT]",
-  longitude: "[ADD LONG]",
+  reviewsUrl: "https://maps.app.goo.gl/voGrWgAu557vn5U76",
+  emergencyNumber: "112",
+  latitude: "17.400246",
+  longitude: "78.4569859",
+  /** The clinic's own Google Maps listing, so directions open Sparrow Clinic and not just the road. */
+  googlePlaceId: "ChIJ_5jXZWOXyzsRSvAAu8utpnc",
   onlineCases: "[WHICH CASES, TO BE FILLED]",
   landmarks: "[LANDMARKS NEAR THE CLINIC]",
   parking: "[PARKING DIRECTIONS]",
@@ -55,13 +57,6 @@ export const links = {
     ? `https://wa.me/${digits(clinic.whatsapp)}?text=${encodeURIComponent(clinic.whatsappMessage)}`
     : "/contact/",
   reviews: isFilled(clinic.reviewsUrl) ? clinic.reviewsUrl : "/contact/",
-  directions: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapQuery())}`,
-  mapEmbed: `https://www.google.com/maps?q=${encodeURIComponent(mapQuery())}&output=embed`,
+  directions: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${clinic.name}, ${address}`)}&destination_place_id=${clinic.googlePlaceId}`,
+  mapEmbed: `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.240315769764!2d78.45441097515541!3d17.400251102434776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb976365d798ff%3A0x77a6adcbbb00f04a!2sSPARROW%20CLINIC!5e0!3m2!1sen!2sin!4v1797989750879!5m2!1sen!2sin`,
 };
-
-function mapQuery() {
-  if (isFilled(clinic.latitude) && isFilled(clinic.longitude)) {
-    return `${clinic.latitude},${clinic.longitude}`;
-  }
-  return `${clinic.street}, ${clinic.city}`;
-}
