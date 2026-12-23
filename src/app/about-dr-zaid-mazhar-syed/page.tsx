@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { BookButton } from "@/components/Actions";
 import { PageHero } from "@/components/PageHero";
@@ -27,9 +28,14 @@ export default function About() {
     <>
       <PageHero crumbs={[{ name: "About the doctor", path }]} title={clinic.doctor} intro={clinic.title} />
       <div className="wrap grid gap-12 py-16 lg:grid-cols-[400px_1fr] lg:gap-[72px] lg:py-20">
-        <div className="photo-slot aspect-[4/5] w-full max-w-[400px] self-start rounded-t-full rounded-b-[28px]">
-          Photo placeholder: {clinic.doctor}
-        </div>
+        <Image
+          src="/drzaid.webp"
+          alt={`Portrait of ${clinic.doctor}`}
+          width={880}
+          height={1100}
+          priority
+          className="aspect-[4/5] w-full max-w-[400px] self-start rounded-t-full rounded-b-[28px] object-cover object-top lg:sticky lg:top-8"
+        />
         <div className="flex flex-col gap-12">
           <section className="flex flex-col gap-4">
             <h2 className="text-3xl">About</h2>

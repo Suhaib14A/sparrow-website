@@ -23,7 +23,7 @@ export const services: Service[] = [
   {
     slug: "hernia-surgery",
     name: "Hernia Surgery",
-    short: "Laparoscopic IPOM, TEP and TAP repair.",
+    short: "A bulge where tissue pushes through a weak spot in the tummy wall, repaired with keyhole or open surgery.",
     meta: "What a hernia is, when to see a surgeon, and how laparoscopic IPOM, TEP and TAP repair work. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What is a hernia?",
@@ -46,7 +46,7 @@ export const services: Service[] = [
   {
     slug: "gallbladder-surgery",
     name: "Gallbladder Stones and Gallbladder Surgery",
-    short: "Gallstones and keyhole gallbladder removal.",
+    short: "Stones that can cause pain after meals, and keyhole surgery to remove the gallbladder when it is needed.",
     meta: "What gallbladder stones are, the signs to watch for, and how keyhole gallbladder surgery works. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What are gallbladder stones?",
@@ -69,7 +69,7 @@ export const services: Service[] = [
   {
     slug: "appendix-surgery",
     name: "Appendicitis and Appendix Surgery",
-    short: "Signs of appendicitis and how the appendix is removed.",
+    short: "Tummy pain that often moves to the lower right side, and surgery to remove an infected appendix.",
     meta: "Signs of appendicitis, when to get urgent help, and how open and keyhole appendix surgery work. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What is appendicitis?",
@@ -92,7 +92,7 @@ export const services: Service[] = [
   {
     slug: "piles-fissure-fistula",
     name: "Piles, Fissure and Fistula Treatment",
-    short: "Haemorrhoids, fissure and fistula, including laser treatment.",
+    short: "Pain, bleeding or lumps around the back passage, treated with medicine, laser or surgery.",
     meta: "How piles (haemorrhoids), fissure and fistula differ, when to see a surgeon, and where laser treatment fits. Sparrow Clinic, Hyderabad.",
     what: {
       heading: "How do these problems differ?",
@@ -115,7 +115,7 @@ export const services: Service[] = [
   {
     slug: "varicose-veins-laser-treatment",
     name: "Varicose Veins Laser Treatment",
-    short: "Why leg veins swell and how laser treatment works.",
+    short: "Swollen, twisted leg veins that can ache or feel heavy, and laser treatment to close the faulty vein.",
     meta: "What varicose veins are, when to see a surgeon, and how laser treatment closes a faulty vein. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What are varicose veins?",
@@ -138,7 +138,7 @@ export const services: Service[] = [
   {
     slug: "circumcision",
     name: "Circumcision, Including Laser",
-    short: "Reasons for circumcision, the methods and aftercare.",
+    short: "Removal of the foreskin for medical, religious or personal reasons, using laser or standard methods.",
     meta: "Why circumcision is done, what the consultation covers, and how laser and standard methods compare. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What is circumcision?",
@@ -161,7 +161,7 @@ export const services: Service[] = [
   {
     slug: "liver-pancreas-bile-duct",
     name: "Liver, Pancreas and Bile Duct (HPB) Surgery",
-    short: "HPB conditions, tests and surgery.",
+    short: "Care for stones, growths and blockages in the liver, pancreas and bile ducts, which can cause jaundice.",
     meta: "What HPB conditions are, warning signs such as jaundice, and how liver, pancreas and bile duct surgery is planned. Sparrow Clinic, Hyderabad.",
     what: {
       heading: "What does HPB mean?",
@@ -184,7 +184,7 @@ export const services: Service[] = [
   {
     slug: "gastrointestinal-surgery",
     name: "Gastro and Gastrointestinal Surgery",
-    short: "Surgery for stomach, food pipe and bowel conditions.",
+    short: "Surgery for problems of the food pipe, stomach and bowel, such as blockages, ulcers and growths.",
     meta: "Which stomach and bowel problems may need surgery, the tests involved, and how keyhole methods work. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What is gastrointestinal surgery?",
@@ -207,7 +207,7 @@ export const services: Service[] = [
   {
     slug: "breast-surgery",
     name: "Breast Surgery",
-    short: "Breast lumps, infections and surgery.",
+    short: "Checks for breast lumps and infections, and surgery when tests show it is needed.",
     meta: "When to have a breast lump checked, which tests are used, and what breast surgery can involve. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What does breast surgery treat?",
@@ -230,7 +230,7 @@ export const services: Service[] = [
   {
     slug: "paediatric-surgery",
     name: "Paediatric Surgery",
-    short: "Common surgical problems in babies and children.",
+    short: "Care for babies and children who may need an operation, for problems such as a hernia.",
     meta: "Common reasons children need a surgeon, what happens at the visit, and how surgery is planned for a child. Sparrow Clinic, Hyderabad.",
     what: {
       heading: "What is paediatric surgery?",
@@ -253,7 +253,7 @@ export const services: Service[] = [
   {
     slug: "cancer-surgery",
     name: "Cancer Surgery",
-    short: "The role of surgery in finding and treating cancer.",
+    short: "Surgery to find out what a growth is or to remove it, often planned along with other cancer treatment.",
     meta: "How surgery is used to diagnose and treat cancer, what to ask at a consultation, and where keyhole methods fit. Sparrow Clinic, Hyderabad.",
     what: {
       heading: "What is cancer surgery?",
@@ -276,7 +276,7 @@ export const services: Service[] = [
   {
     slug: "laparoscopic-hysterectomy",
     name: "Laparoscopic Hysterectomy",
-    short: "Keyhole removal of the womb: reasons and options.",
+    short: "Removal of the womb through small cuts, for problems such as fibroids or heavy bleeding.",
     meta: "Why a hysterectomy may be advised, what else can be tried first, and how the keyhole operation works. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What is a hysterectomy?",
@@ -299,7 +299,7 @@ export const services: Service[] = [
   {
     slug: "diabetic-foot-wound-care",
     name: "Diabetic Foot and Wound Care",
-    short: "Foot sores, infections and slow-healing wounds.",
+    short: "Care for foot sores, infections and wounds that are slow to heal, especially in people with diabetes.",
     meta: "Why diabetes harms the feet, which signs need quick care, and how foot sores and wounds are treated. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "Why does diabetes affect the feet?",
@@ -322,7 +322,7 @@ export const services: Service[] = [
   {
     slug: "surgery-with-diabetes-high-blood-pressure-or-pregnancy",
     name: "Surgery with Diabetes, High Blood Pressure or Pregnancy",
-    short: "Extra planning before, during and after surgery.",
+    short: "Extra checks and planning before surgery if you have diabetes, high blood pressure or are pregnant.",
     meta: "How surgery is planned for people with diabetes, high blood pressure or a pregnancy, and what to tell the doctor. Sparrow Clinic, Hyderabad.",
     what: {
       heading: "Why is extra planning needed?",
@@ -345,7 +345,7 @@ export const services: Service[] = [
   {
     slug: "emergency-general-surgery",
     name: "Emergency General Surgery",
-    short: "Sudden problems that need a hospital quickly.",
+    short: "Sudden problems, such as severe tummy pain or a trapped hernia, that need a hospital at once.",
     meta: "Signs that need a hospital at once, what emergency surgery treats, and how follow-up care works. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
       heading: "What is emergency general surgery?",
@@ -368,7 +368,7 @@ export const services: Service[] = [
   {
     slug: "robotic-and-keyhole-surgery",
     name: "Robotic and Keyhole Surgery",
-    short: "How small cuts, a camera and fine tools are used in place of open surgery.",
+    short: "Operations done through small cuts with a camera and fine tools, in place of one large cut.",
     meta: "How laparoscopic (keyhole) and robotic surgery work, how they differ from open surgery, and who they may suit. Sparrow Clinic, Hyderabad.",
     what: {
       heading: "What is minimally invasive surgery?",

@@ -47,14 +47,14 @@ export default function HowToBook() {
         title="How to book"
         intro="Choose the way that is easiest for you. A family member or friend can do it for you."
       />
-      <div className="wrap flex max-w-[980px] flex-col gap-16 py-16 lg:py-20">
+      <div className="wrap grid gap-x-10 gap-y-14 py-16 lg:grid-cols-2 lg:py-20">
         {ways.map((way) => (
-          <section key={way.id} id={way.id} className="flex flex-col gap-7">
-            <h2 className="h-section">{way.title}</h2>
-            <ol className="flex flex-col gap-4">
+          <section key={way.id} id={way.id} className="flex flex-col gap-5">
+            <h2 className="text-3xl">{way.title}</h2>
+            <ol className="flex flex-col gap-3">
               {way.steps.map((step, i) => (
-                <li key={step} className="card text-ink flex items-center gap-5 p-6 text-[22px] leading-normal sm:gap-7 sm:text-2xl">
-                  <span aria-hidden="true" className="bg-teal flex size-14 shrink-0 items-center justify-center rounded-full text-[28px] font-black text-white">
+                <li key={step} className="card text-ink flex items-center gap-4 px-5 py-4 leading-normal">
+                  <span aria-hidden="true" className="bg-teal flex size-10 shrink-0 items-center justify-center rounded-full text-xl font-black text-white">
                     {i + 1}
                   </span>
                   {step}
@@ -64,9 +64,9 @@ export default function HowToBook() {
             <div className="flex">{way.button}</div>
           </section>
         ))}
-        <section className="bg-mist flex flex-col items-start gap-4 rounded-3xl p-8">
-          <h2 className="text-[28px]">Good to know</h2>
-          <ul className="flex list-disc flex-col gap-2 pl-6 text-xl">
+        <section className="bg-mist flex flex-col items-start gap-4 rounded-3xl p-8 lg:col-span-2">
+          <h2 className="text-2xl">Good to know</h2>
+          <ul className="flex list-disc flex-col gap-2 pl-6">
             <li>Please do not send your symptoms or reports. Bring your reports to the visit.</li>
             <li>Clinic hours: {clinic.hours}.</li>
             <li>You can also pick a time yourself on this website.</li>

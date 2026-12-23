@@ -38,7 +38,6 @@ export const clinic = {
   longitude: "78.4569859",
   /** The clinic's own Google Maps listing, so directions open Sparrow Clinic and not just the road. */
   googlePlaceId: "ChIJ_5jXZWOXyzsRSvAAu8utpnc",
-  onlineCases: "all the conditions we treat",
   landmarks: "Near Shanti Nagar Garden Park.",
   parking: "Parking is available in front of the clinic.",
   dataContact: "Phone: +91 99636 31132",

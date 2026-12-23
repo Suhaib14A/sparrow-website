@@ -3,6 +3,7 @@ import Image from "next/image";
 import { BookButton, CallButton, WhatsAppButton } from "@/components/Actions";
 import { Icon } from "@/components/Icon";
 import { MapEmbed } from "@/components/MapEmbed";
+import { Testimonials } from "@/components/Testimonials";
 import { address, clinic, links } from "@/config/clinic";
 import { getService } from "@/data/services";
 import { pageMeta } from "@/lib/seo";
@@ -111,20 +112,23 @@ export default function Home() {
           <Link
             href={`/services/${featured.slug}/`}
             prefetch={false}
-            className="bg-ink text-foam lift flex flex-col justify-between gap-8 rounded-3xl p-8 no-underline sm:row-span-2 lg:min-h-96"
+            className="group bg-ink text-foam lift flex flex-col justify-between gap-8 rounded-3xl p-8 no-underline sm:row-span-2 lg:min-h-96"
           >
             <Icon name="scope" size={52} className="text-mint" />
             <span className="flex flex-col gap-3">
               <span className="text-[28px] leading-tight font-black text-white">{featured.name}</span>
-              <span>{featured.short}</span>
-              <span className="text-mint font-bold">Learn how it works</span>
+              <span className="text-ink bg-mint flex size-11 items-center justify-center self-end rounded-full transition-transform group-hover:translate-x-1">
+                <Icon name="arrow" size={20} />
+              </span>
             </span>
           </Link>
           {main.map((service, i) => (
-            <Link key={service.slug} href={`/services/${service.slug}/`} prefetch={false} className="card lift flex flex-col gap-1.5 p-7 no-underline">
+            <Link key={service.slug} href={`/services/${service.slug}/`} prefetch={false} className="group card lift flex min-h-48 flex-col gap-1.5 p-7 no-underline">
               <span className="text-teal text-[15px] font-bold">{String(i + 1).padStart(2, "0")}</span>
               <span className="text-ink text-[22px] leading-tight font-black">{service.name}</span>
-              <span className="text-muted">{service.short}</span>
+              <span className="bg-mist text-teal mt-auto flex size-11 items-center justify-center self-end rounded-full transition-transform group-hover:translate-x-1">
+                <Icon name="arrow" size={20} />
+              </span>
             </Link>
           ))}
         </div>
@@ -178,6 +182,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Testimonials />
 
       <section className="wrap grid items-center gap-10 py-20 lg:grid-cols-2 lg:py-26">
         <div className="flex flex-col items-start gap-5">

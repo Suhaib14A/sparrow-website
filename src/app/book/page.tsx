@@ -22,7 +22,7 @@ export default function Book() {
         className="max-w-[1096px] pb-36 lg:pb-40"
       />
       <div className="wrap relative -mt-24 flex max-w-[1096px] flex-col gap-8 pb-20">
-        <BookingChooser onlineNote={`Online consultations are for ${clinic.onlineCases}.`} />
+        <BookingChooser />
         <noscript>
           <p>The calendar needs JavaScript. Please book by WhatsApp or phone instead.</p>
         </noscript>

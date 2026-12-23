@@ -17,7 +17,7 @@ const cards = [
   { type: "online", icon: "video", name: "Online consultation", line: "Video consultation from home", heading: "Book an online consultation" },
 ] as const;
 
-export function BookingChooser({ onlineNote }: { onlineNote: string }) {
+export function BookingChooser() {
   const [choice, setChoice] = useState<VisitType | null>(null);
   const panel = useRef<HTMLElement>(null);
   const chosen = cards.find((card) => card.type === choice);
@@ -46,7 +46,6 @@ export function BookingChooser({ onlineNote }: { onlineNote: string }) {
                 <span>{card.line}</span>
                 {on && <span className="bg-teal absolute top-6 right-6 rounded-full px-3.5 py-1 text-[15px] font-bold text-white">Selected</span>}
               </button>
-              {card.type === "online" && <p className="text-muted px-2">{onlineNote}</p>}
             </div>
           );
         })}
