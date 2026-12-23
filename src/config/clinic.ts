@@ -19,7 +19,7 @@ export const clinic = {
   street: "Shanti Nagar Rd, AC Guards, Lakdikapul",
   city: "Hyderabad",
   state: "Telangana",
-  pinCode: "[ADD PIN CODE]",
+  pinCode: "500028",
   /** Shown as written. The call link is made from its digits. */
   phone: "+91 99636 31132",
   /** With country code, for example +91 00000 00000. */

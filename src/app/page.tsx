@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { BookButton, CallButton, WhatsAppButton } from "@/components/Actions";
 import { Icon } from "@/components/Icon";
 import { MapEmbed } from "@/components/MapEmbed";
@@ -23,9 +24,9 @@ const main = [
 ].map(getService);
 
 const facts = [
-  { icon: "clock", label: "Hours", value: clinic.hours },
-  { icon: "pin", label: "Address", value: address },
-  { icon: "phone", label: "Phone", value: clinic.phone },
+  { icon: "clock", label: "Hours", value: clinic.hours.replace(", ", "\n"), href: null },
+  { icon: "pin", label: "Address", value: address, href: links.directions },
+  { icon: "phone", label: "Phone", value: clinic.phone, href: links.call },
 ] as const;
 
 const visits = [
@@ -56,9 +57,14 @@ export default function Home() {
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-[440px]">
-            <div className="photo-slot aspect-[4/5] rounded-t-full rounded-b-[28px]">
-              Photo placeholder: {clinic.doctor}
-            </div>
+                        <Image
+              src="/drzaid.webp"
+              alt={`Portrait of ${clinic.doctor}`}
+              width={880}
+              height={1100}
+              priority
+              className="aspect-[4/5] w-full rounded-t-full rounded-b-[28px] object-cover object-top"
+            />
             <div className="shadow-card absolute inset-x-4 bottom-4 rounded-2xl bg-white px-5 py-4 leading-snug lg:right-auto lg:bottom-9 lg:-left-12">
               <p className="text-ink font-black">{clinic.doctor}</p>
               <p className="text-muted text-base">MBBS, MS, FMAS, FALS-HPB</p>
@@ -77,7 +83,15 @@ export default function Home() {
                 </span>
                 {fact.label}
               </dt>
-              <dd className="text-ink font-bold">{fact.value}</dd>
+              <dd className="text-ink font-bold whitespace-pre-line">
+                {fact.href ? (
+                  <a href={fact.href} className="hover:text-teal underline underline-offset-4">
+                    {fact.value}
+                  </a>
+                ) : (
+                  fact.value
+                )}
+              </dd>
             </div>
           ))}
         </dl>
@@ -136,8 +150,14 @@ export default function Home() {
         <div aria-hidden="true" className="absolute -bottom-64 -left-44 size-[560px] rounded-full border border-[#285a5c]" />
         <div className="wrap relative grid items-center gap-12 py-20 lg:grid-cols-[460px_1fr] lg:gap-[72px] lg:py-26">
           <div className="flex aspect-square w-full max-w-[460px] items-center justify-center rounded-[28px] border-2 border-dashed border-[#4e8587] bg-[#1a4749] p-6 text-center text-base font-bold text-[#b7dada]">
-            Photo placeholder: the doctor at the clinic
-          </div>
+            <Image
+              src="/drzaid.webp"
+              alt={`Portrait of ${clinic.doctor}`}
+              width={880}
+              height={1100}
+              priority
+              className="aspect-[4/5] w-full rounded-[20px] object-cover"
+            />          </div>
           <div className="flex flex-col items-start gap-5">
             <p className="eyebrow text-mint">Your surgeon</p>
             <h2 className="h-section text-white">{clinic.doctor}</h2>
