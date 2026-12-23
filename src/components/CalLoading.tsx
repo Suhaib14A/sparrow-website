@@ -1,9 +1,12 @@
 import { Icon } from "./Icon";
 
-/** Fills the 700px calendar space while Cal.com loads, so the page does not jump. */
+/** About the height of the finished calendar, so the page does not jump when it appears. */
+export const calSpace = "min-h-[700px] md:min-h-[570px]";
+
+/** Fills the calendar space while Cal.com loads. */
 export function CalLoading({ failed = false }: { failed?: boolean }) {
   return (
-    <div role="status" className="absolute inset-0 flex min-h-[700px] flex-col items-center justify-center gap-4 p-6 text-center">
+    <div role="status" className="card shadow-card absolute inset-0 flex flex-col items-center justify-center gap-4 p-6 text-center">
       <span className="bg-mist text-teal flex size-[72px] items-center justify-center rounded-full">
         <Icon name="calendar" size={32} />
       </span>

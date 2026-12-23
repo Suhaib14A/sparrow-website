@@ -39,7 +39,7 @@ export function Footer() {
               <span className="text-xl font-black text-white">{clinic.name}</span>
             </span>
             <span>{address}</span>
-            <span>Phone: {clinic.phone}</span>
+            <span>{clinic.phone}</span>
           </address>
           {columns.map((column) => (
             <nav key={column.title} aria-label={column.title} className="flex flex-col items-start">

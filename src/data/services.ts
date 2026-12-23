@@ -22,7 +22,7 @@ export type Service = {
 export const services: Service[] = [
   {
     slug: "hernia-surgery",
-    name: "Hernia surgery",
+    name: "Hernia Surgery",
     short: "Laparoscopic IPOM, TEP and TAP repair.",
     meta: "What a hernia is, when to see a surgeon, and how laparoscopic IPOM, TEP and TAP repair work. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -45,7 +45,7 @@ export const services: Service[] = [
   },
   {
     slug: "gallbladder-surgery",
-    name: "Gallbladder stones and gallbladder surgery",
+    name: "Gallbladder Stones and Gallbladder Surgery",
     short: "Gallstones and keyhole gallbladder removal.",
     meta: "What gallbladder stones are, the signs to watch for, and how keyhole gallbladder surgery works. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -68,7 +68,7 @@ export const services: Service[] = [
   },
   {
     slug: "appendix-surgery",
-    name: "Appendicitis and appendix surgery",
+    name: "Appendicitis and Appendix Surgery",
     short: "Signs of appendicitis and how the appendix is removed.",
     meta: "Signs of appendicitis, when to get urgent help, and how open and keyhole appendix surgery work. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -91,7 +91,7 @@ export const services: Service[] = [
   },
   {
     slug: "piles-fissure-fistula",
-    name: "Piles, fissure and fistula treatment",
+    name: "Piles, Fissure and Fistula Treatment",
     short: "Haemorrhoids, fissure and fistula, including laser treatment.",
     meta: "How piles (haemorrhoids), fissure and fistula differ, when to see a surgeon, and where laser treatment fits. Sparrow Clinic, Hyderabad.",
     what: {
@@ -114,7 +114,7 @@ export const services: Service[] = [
   },
   {
     slug: "varicose-veins-laser-treatment",
-    name: "Varicose veins laser treatment",
+    name: "Varicose Veins Laser Treatment",
     short: "Why leg veins swell and how laser treatment works.",
     meta: "What varicose veins are, when to see a surgeon, and how laser treatment closes a faulty vein. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -137,7 +137,7 @@ export const services: Service[] = [
   },
   {
     slug: "circumcision",
-    name: "Circumcision, including laser",
+    name: "Circumcision, Including Laser",
     short: "Reasons for circumcision, the methods and aftercare.",
     meta: "Why circumcision is done, what the consultation covers, and how laser and standard methods compare. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -160,7 +160,7 @@ export const services: Service[] = [
   },
   {
     slug: "liver-pancreas-bile-duct",
-    name: "Liver, pancreas and bile duct (HPB) surgery",
+    name: "Liver, Pancreas and Bile Duct (HPB) Surgery",
     short: "HPB conditions, tests and surgery.",
     meta: "What HPB conditions are, warning signs such as jaundice, and how liver, pancreas and bile duct surgery is planned. Sparrow Clinic, Hyderabad.",
     what: {
@@ -183,7 +183,7 @@ export const services: Service[] = [
   },
   {
     slug: "gastrointestinal-surgery",
-    name: "Gastro and gastrointestinal surgery",
+    name: "Gastro and Gastrointestinal Surgery",
     short: "Surgery for stomach, food pipe and bowel conditions.",
     meta: "Which stomach and bowel problems may need surgery, the tests involved, and how keyhole methods work. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -206,7 +206,7 @@ export const services: Service[] = [
   },
   {
     slug: "breast-surgery",
-    name: "Breast surgery",
+    name: "Breast Surgery",
     short: "Breast lumps, infections and surgery.",
     meta: "When to have a breast lump checked, which tests are used, and what breast surgery can involve. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -229,7 +229,7 @@ export const services: Service[] = [
   },
   {
     slug: "paediatric-surgery",
-    name: "Paediatric surgery",
+    name: "Paediatric Surgery",
     short: "Common surgical problems in babies and children.",
     meta: "Common reasons children need a surgeon, what happens at the visit, and how surgery is planned for a child. Sparrow Clinic, Hyderabad.",
     what: {
@@ -252,7 +252,7 @@ export const services: Service[] = [
   },
   {
     slug: "cancer-surgery",
-    name: "Cancer surgery",
+    name: "Cancer Surgery",
     short: "The role of surgery in finding and treating cancer.",
     meta: "How surgery is used to diagnose and treat cancer, what to ask at a consultation, and where keyhole methods fit. Sparrow Clinic, Hyderabad.",
     what: {
@@ -275,7 +275,7 @@ export const services: Service[] = [
   },
   {
     slug: "laparoscopic-hysterectomy",
-    name: "Laparoscopic hysterectomy",
+    name: "Laparoscopic Hysterectomy",
     short: "Keyhole removal of the womb: reasons and options.",
     meta: "Why a hysterectomy may be advised, what else can be tried first, and how the keyhole operation works. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -298,7 +298,7 @@ export const services: Service[] = [
   },
   {
     slug: "diabetic-foot-wound-care",
-    name: "Diabetic foot and wound care",
+    name: "Diabetic Foot and Wound Care",
     short: "Foot sores, infections and slow-healing wounds.",
     meta: "Why diabetes harms the feet, which signs need quick care, and how foot sores and wounds are treated. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -321,7 +321,7 @@ export const services: Service[] = [
   },
   {
     slug: "surgery-with-diabetes-high-blood-pressure-or-pregnancy",
-    name: "Surgery with diabetes, high blood pressure or pregnancy",
+    name: "Surgery with Diabetes, High Blood Pressure or Pregnancy",
     short: "Extra planning before, during and after surgery.",
     meta: "How surgery is planned for people with diabetes, high blood pressure or a pregnancy, and what to tell the doctor. Sparrow Clinic, Hyderabad.",
     what: {
@@ -344,7 +344,7 @@ export const services: Service[] = [
   },
   {
     slug: "emergency-general-surgery",
-    name: "Emergency general surgery",
+    name: "Emergency General Surgery",
     short: "Sudden problems that need a hospital quickly.",
     meta: "Signs that need a hospital at once, what emergency surgery treats, and how follow-up care works. Sparrow Clinic, Lakdikapul, Hyderabad.",
     what: {
@@ -367,7 +367,7 @@ export const services: Service[] = [
   },
   {
     slug: "robotic-and-keyhole-surgery",
-    name: "Robotic and keyhole surgery",
+    name: "Robotic and Keyhole Surgery",
     short: "How small cuts, a camera and fine tools are used in place of open surgery.",
     meta: "How laparoscopic (keyhole) and robotic surgery work, how they differ from open surgery, and who they may suit. Sparrow Clinic, Hyderabad.",
     what: {

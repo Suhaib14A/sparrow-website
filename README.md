@@ -55,11 +55,8 @@ First put this folder in a GitHub repository.
 
 ## Cal.com settings
 
-The calendar's questions are set in Cal.com, not here. For both event types, open Advanced, then Booking questions:
+The calendar's questions are set in Cal.com, not here. For each event type, open Advanced, then Booking questions.
 
-- Make phone number required.
-- Hide "Additional notes", so patients do not type symptoms.
-- Remove "Department", or add it to the privacy policy.
-- Hide email if your settings allow it. If email stays, add it to the list in `src/app/privacy-policy/page.tsx`.
+The privacy policy lists what these forms ask for, so change `src/app/privacy-policy/page.tsx` whenever you change a question.
 
 Cal.com code loads only after a visitor chooses a card on `/book`.

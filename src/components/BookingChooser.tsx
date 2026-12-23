@@ -3,13 +3,13 @@
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import { cal, calPageUrl, type VisitType } from "@/config/cal";
-import { CalLoading } from "./CalLoading";
+import { CalLoading, calSpace } from "./CalLoading";
 import { Icon } from "./Icon";
 
 // Nothing from Cal.com is downloaded until a card is chosen.
 const CalEmbed = dynamic(() => import("./CalEmbed"), {
   ssr: false,
-  loading: () => <div className="relative min-h-[700px]"><CalLoading /></div>,
+  loading: () => <div className={`relative ${calSpace}`}><CalLoading /></div>,
 });
 
 const cards = [
@@ -55,9 +55,7 @@ export function BookingChooser({ onlineNote }: { onlineNote: string }) {
       {chosen ? (
         <section ref={panel} aria-labelledby="calendar-heading" className="flex scroll-mt-6 flex-col gap-4">
           <h2 id="calendar-heading" className="text-[32px] leading-tight">{chosen.heading}</h2>
-          <div className="card shadow-card overflow-hidden">
-            <CalEmbed key={chosen.type} {...cal[chosen.type]} />
-          </div>
+          <CalEmbed key={chosen.type} {...cal[chosen.type]} />
           <a
             href={calPageUrl(cal[chosen.type].calLink)}
             target="_blank"

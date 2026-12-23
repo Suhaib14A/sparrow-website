@@ -19,9 +19,9 @@ export default function Book() {
         crumbs={[{ name: "Book an appointment", path }]}
         title="Book an appointment"
         intro={`Choose how you would like to see ${clinic.doctor}. The calendar opens below.`}
-        className="max-w-[1040px] pb-36 lg:pb-40"
+        className="max-w-[1096px] pb-36 lg:pb-40"
       />
-      <div className="wrap relative -mt-24 flex max-w-[1040px] flex-col gap-8 pb-20">
+      <div className="wrap relative -mt-24 flex max-w-[1096px] flex-col gap-8 pb-20">
         <BookingChooser onlineNote={`Online consultations are for ${clinic.onlineCases}.`} />
         <noscript>
           <p>The calendar needs JavaScript. Please book by WhatsApp or phone instead.</p>

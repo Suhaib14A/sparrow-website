@@ -3,7 +3,7 @@
 import Cal, { getCalApi } from "@calcom/embed-react";
 import { useEffect, useState } from "react";
 import { calBrand } from "@/config/cal";
-import { CalLoading } from "./CalLoading";
+import { CalLoading, calSpace } from "./CalLoading";
 
 /** One Cal.com inline calendar. Each one on a page needs its own namespace. */
 export default function CalEmbed({ namespace, calLink }: { namespace: string; calLink: string }) {
@@ -17,6 +17,8 @@ export default function CalEmbed({ namespace, calLink }: { namespace: string; ca
       cal("on", { action: "linkReady", callback: () => setStatus("ready") });
       cal("on", { action: "linkFailed", callback: () => setStatus("failed") });
       cal("ui", {
+        // The site is light only, so the calendar must not follow the visitor's dark mode.
+        theme: "light",
         hideEventTypeDetails: false,
         layout: "month_view",
         cssVarsPerTheme: {
@@ -30,14 +32,15 @@ export default function CalEmbed({ namespace, calLink }: { namespace: string; ca
     };
   }, [namespace]);
 
+  // Cal.com sets the height itself once the calendar is ready.
   return (
-    <div className="relative min-h-[700px]">
+    <div className={`relative ${status === "ready" ? "" : calSpace}`}>
       {status !== "ready" && <CalLoading failed={status === "failed"} />}
       <Cal
         namespace={namespace}
         calLink={calLink}
-        style={{ width: "100%", height: "100%", overflow: "scroll" }}
-        config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true" }}
+        style={{ width: "100%", height: "100%", overflow: "hidden" }}
+        config={{ theme: "light", layout: "month_view", useSlotsViewOnSmallScreen: "true" }}
       />
     </div>
   );
