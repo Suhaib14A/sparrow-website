@@ -25,7 +25,7 @@ export function pageMeta(input: { title: string; description: string; path: stri
 // Unfilled facts are left out, so search engines never read a [PLACEHOLDER].
 const when = <T extends object>(ok: boolean, value: T) => (ok ? value : {});
 
-function practice(type: "Physician" | "MedicalClinic", name: string, id: string) {
+function practice(type: "Physician" | "MedicalClinic", name: string, id: string, sameAs: string[]) {
   return {
     "@type": type,
     "@id": absolute(`/#${id}`),
@@ -45,7 +45,7 @@ function practice(type: "Physician" | "MedicalClinic", name: string, id: string)
     ...when(isFilled(clinic.latitude) && isFilled(clinic.longitude), {
       geo: { "@type": "GeoCoordinates", latitude: clinic.latitude, longitude: clinic.longitude },
     }),
-    ...when(clinic.sameAs.length > 0, { sameAs: clinic.sameAs }),
+    ...when(sameAs.length > 0, { sameAs }),
     potentialAction: {
       "@type": "ReserveAction",
       target: { "@type": "EntryPoint", urlTemplate: absolute("/book/") },
@@ -56,8 +56,8 @@ function practice(type: "Physician" | "MedicalClinic", name: string, id: string)
 export const clinicSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    { ...practice("MedicalClinic", clinic.name, "clinic"), description: `${address}. ${clinic.title}.` .replace(/ \[[^\]]*\]/g, "") },
-    { ...practice("Physician", clinic.doctor, "doctor"), description: clinic.title, parentOrganization: { "@id": absolute("/#clinic") } },
+    { ...practice("MedicalClinic", clinic.name, "clinic", clinic.sameAs), description: `${address}. ${clinic.title}.` .replace(/ \[[^\]]*\]/g, "") },
+    { ...practice("Physician", clinic.doctor, "doctor", clinic.doctorSameAs), description: clinic.title, parentOrganization: { "@id": absolute("/#clinic") } },
   ],
 };
 

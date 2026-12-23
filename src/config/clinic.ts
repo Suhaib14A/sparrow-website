@@ -3,9 +3,13 @@
  * data read from here, so name, address and phone always match.
  * Values in [SQUARE BRACKETS] still need filling in.
  */
+// Vercel gives the site's main address while it builds: the vercel.app one, or
+// your own domain once it is connected. Other hosts need the address typed here.
+const vercelAddress = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
 export const clinic = {
   /** Live address of the site, with no slash at the end. */
-  siteUrl: "https://sparrow-clinic.example",
+  siteUrl: vercelAddress ? `https://${vercelAddress}` : "https://sparrow-clinic.example",
   name: "Sparrow Clinic",
   doctor: "Dr. Zaid Mazhar Syed",
   title: "Robotic HPB (Gastro) and Laparoscopic Surgeon",
@@ -15,7 +19,7 @@ export const clinic = {
     "FMAS",
     "FALS-HPB (Robotic fellowship)",
   ],
-  experience: "[YEARS]",
+  experience: "6 years",
   street: "Shanti Nagar Rd, AC Guards, Lakdikapul",
   city: "Hyderabad",
   state: "Telangana",
@@ -34,12 +38,13 @@ export const clinic = {
   longitude: "78.4569859",
   /** The clinic's own Google Maps listing, so directions open Sparrow Clinic and not just the road. */
   googlePlaceId: "ChIJ_5jXZWOXyzsRSvAAu8utpnc",
-  onlineCases: "[WHICH CASES, TO BE FILLED]",
-  landmarks: "[LANDMARKS NEAR THE CLINIC]",
-  parking: "[PARKING DIRECTIONS]",
-  dataContact: "[EMAIL OR PHONE FOR DATA REQUESTS]",
-  /** Google Business, Instagram and other official profile addresses. */
-  sameAs: [] as string[],
+  onlineCases: "all the conditions we treat",
+  landmarks: "Near Shanti Nagar Garden Park.",
+  parking: "Parking is available in front of the clinic.",
+  dataContact: "Phone: +91 99636 31132",
+  /** Official profile addresses, for search engines. The clinic's and the doctor's are kept apart. */
+  sameAs: ["https://www.instagram.com/sparrowclinichyd/"] as string[],
+  doctorSameAs: ["https://www.instagram.com/drzaidsurgeon/"] as string[],
 };
 
 export const address = `${clinic.street}, ${clinic.city} ${clinic.pinCode}`;

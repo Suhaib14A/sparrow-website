@@ -27,6 +27,12 @@ Needs Node.js 24.
 
 First put this folder in a GitHub repository.
 
+### Vercel
+
+1. Sign in at vercel.com, add a new project and import the GitHub repository.
+2. Keep the settings it suggests for Next.js, then deploy.
+3. In the project's environment variable settings, keep "Automatically expose System Environment Variables" on. The site uses it to learn its own vercel.app address.
+
 ### Netlify
 
 1. Sign in at netlify.com and choose to import a project from GitHub.
@@ -42,9 +48,9 @@ First put this folder in a GitHub repository.
 ### Connect a domain
 
 1. Buy a domain from any registrar.
-2. Add it in the domain settings of your Netlify or Cloudflare Pages project.
+2. Add it in the domain settings of your Vercel, Netlify or Cloudflare Pages project.
 3. Add the DNS records it shows you at your registrar, or move the domain's nameservers as it suggests. HTTPS is set up for you.
-4. Put the same address in `siteUrl` in `src/config/clinic.ts`, then push.
+4. On Vercel, deploy again and the site picks up the new address. On other hosts, put it in `siteUrl` in `src/config/clinic.ts`, then push.
 5. Add the site in Google Search Console and submit `https://your-domain/sitemap.xml`.
 
 ## Cal.com settings

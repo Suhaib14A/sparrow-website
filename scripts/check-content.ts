@@ -27,7 +27,7 @@ for (const s of services) {
 const unfilled = Object.entries({ ...clinic, clinicVisitCalLink: cal.clinic.calLink })
   .filter(([, value]) => typeof value === "string" && !isFilled(value))
   .map(([key, value]) => `${key}: ${value}`);
-if (clinic.siteUrl.endsWith(".example")) unfilled.push("siteUrl: still the example address");
+if (clinic.siteUrl.endsWith(".example")) unfilled.push("siteUrl: filled in by Vercel when it builds; on another host, type it in");
 if (!clinic.hoursSchema.length) unfilled.push("hoursSchema: empty");
 if (!clinic.sameAs.length) unfilled.push("sameAs: empty");
 console.log(`\nStill to fill in (${unfilled.length}):\n  ${unfilled.join("\n  ")}`);
