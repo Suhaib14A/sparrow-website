@@ -32,7 +32,7 @@ export function Header() {
             <span className="text-2xl font-black tracking-[0.03em]">
               SPARROW
             </span>
-            <span className="mt-1.5 self-start text-[13px] tracking-[0.42em]">
+            <span className="mt-0.5 self-start text-[13px] tracking-[0.42em]">
               CLINIC
             </span>
           </span>

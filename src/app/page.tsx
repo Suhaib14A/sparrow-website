@@ -48,7 +48,7 @@ export default function Home() {
               Lakdikapul, Hyderabad
             </p>
             <h1 className="text-5xl leading-[1.02] tracking-tight sm:text-7xl lg:text-[76px]">{clinic.name}</h1>
-            <p className="max-w-[32ch] text-xl leading-normal sm:text-[23px]">
+            <p className="max-w-[44ch] text-xl leading-normal sm:text-[23px]">
               Keyhole and robotic surgery with <strong className="text-teal">{clinic.doctor}</strong>, {clinic.title}.
             </p>
             <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap">
